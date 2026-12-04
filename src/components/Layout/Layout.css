@@ -1,0 +1,8 @@
+.layout { height: 100vh; display: flex; flex-direction: column; }
+.topbar { height: 60px; background: #fff; border-bottom: 1px solid #e5e7eb; }
+.body { flex: 1; display: flex; min-height: 0; }
+.sidebar { width: 220px; background: #1e293b; padding: 16px 10px; display: flex; flex-direction: column; gap: 4px; }
+.side-link { color: #cbd5e1; text-decoration: none; padding: 10px 14px; border-radius: 8px; }
+.side-link:hover { background: #334155; color: #fff; }
+.side-link.active { background: #0d6efd; color: #fff; }
+.content { flex: 1; overflow-y: auto; padding: 24px; }
